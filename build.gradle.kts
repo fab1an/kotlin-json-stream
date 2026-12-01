@@ -59,7 +59,7 @@ kotlin {
 }
 
 dependencies {
-    dokkaPlugin("org.jetbrains.dokka:versioning-plugin:2.2.0")
+    dokkaPlugin("org.jetbrains.dokka:versioning-plugin:2.3.0")
 }
 
 dokka {
