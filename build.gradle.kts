@@ -42,7 +42,7 @@ kotlin {
     sourceSets {
         commonMain {
             dependencies {
-                api("com.squareup.okio:okio:3.18.2")
+                api("com.squareup.okio:okio:3.19.0")
             }
         }
         commonTest {
